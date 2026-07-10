@@ -1,0 +1,95 @@
+{
+  "nomEntreprise": {
+    "type": "text",
+    "label": "Nom de l'enseigne",
+    "category": "Général",
+    "order": 1,
+    "maxLength": 60
+  },
+  "accroche": {
+    "type": "text",
+    "label": "Phrase d'accroche",
+    "category": "Général",
+    "order": 2,
+    "maxLength": 100
+  },
+  "description": {
+    "type": "textarea",
+    "label": "Description du tabac",
+    "category": "Général",
+    "order": 3,
+    "maxLength": 600
+  },
+  "ouvert": {
+    "type": "boolean",
+    "label": "Actuellement ouvert",
+    "category": "Général",
+    "order": 4
+  },
+  "couleurPrincipale": {
+    "type": "color",
+    "label": "Couleur principale",
+    "category": "Apparence",
+    "order": 1
+  },
+  "couleurAccent": {
+    "type": "color",
+    "label": "Couleur d'accent",
+    "category": "Apparence",
+    "order": 2
+  },
+  "produits": {
+    "type": "list",
+    "label": "Produits / services",
+    "category": "Produits",
+    "order": 1,
+    "itemType": "object",
+    "itemLabel": "Produit",
+    "itemSchema": {
+      "nom": { "type": "text", "label": "Nom du produit" },
+      "description": { "type": "textarea", "label": "Description" },
+      "prix": { "type": "number", "label": "Prix (€)", "min": 0, "step": 0.1 },
+      "enAvant": { "type": "boolean", "label": "Mettre en avant" }
+    }
+  },
+  "horaires": {
+    "type": "object",
+    "label": "Horaires d'ouverture",
+    "category": "Contact",
+    "order": 1,
+    "fields": {
+      "lundi": { "type": "text", "label": "Lundi" },
+      "mardi": { "type": "text", "label": "Mardi" },
+      "mercredi": { "type": "text", "label": "Mercredi" },
+      "jeudi": { "type": "text", "label": "Jeudi" },
+      "vendredi": { "type": "text", "label": "Vendredi" },
+      "samedi": { "type": "text", "label": "Samedi" },
+      "dimanche": { "type": "text", "label": "Dimanche" }
+    }
+  },
+  "contact": {
+    "type": "object",
+    "label": "Coordonnées",
+    "category": "Contact",
+    "order": 2,
+    "fields": {
+      "adresse": { "type": "text", "label": "Adresse" },
+      "telephone": { "type": "text", "label": "Téléphone" },
+      "email": { "type": "text", "label": "E-mail" },
+      "siteWeb": { "type": "url", "label": "Site web / réseau social" }
+    }
+  },
+  "avis": {
+    "type": "list",
+    "label": "Avis clients",
+    "category": "Avis",
+    "order": 1,
+    "itemType": "object",
+    "itemLabel": "Avis",
+    "itemSchema": {
+      "auteur": { "type": "text", "label": "Nom du client" },
+      "note": { "type": "number", "label": "Note (/5)", "min": 1, "max": 5, "step": 1 },
+      "commentaire": { "type": "textarea", "label": "Commentaire" }
+    }
+  }
+}

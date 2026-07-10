@@ -1,0 +1,298 @@
+:root {
+  --color-principal: #8B4513; /* marron */
+  --color-accent: #D4A373;
+  --color-fond: #FAF6EC;
+  --color-papier: #F1E9D8;
+  --color-encre: #2B2420;
+  --color-encre-douce: #6B5F51;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-texte: "Inter", -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--color-fond);
+  color: var(--color-encre);
+  font-family: var(--font-texte);
+  line-height: 1.5;
+}
+
+h1, h2 { font-family: var(--font-display); margin: 0; }
+
+/* ---------- HERO ---------- */
+
+.hero {
+  position: relative;
+  background: var(--color-principal);
+  color: var(--color-fond);
+  padding: 0 0 64px;
+  overflow: hidden;
+}
+
+.hero__ribbon {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-align: center;
+  padding: 8px 16px;
+  background: var(--color-encre);
+  color: var(--color-fond);
+}
+
+.hero__ribbon.ouvert { background: var(--color-accent); color: var(--color-encre); }
+.hero__ribbon.ferme { background: var(--color-encre); color: var(--color-fond); }
+
+.hero__inner {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 72px 24px 40px;
+  text-align: center;
+}
+
+.hero__eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  opacity: 0.85;
+  margin: 0 0 18px;
+}
+
+.hero__nom {
+  font-size: clamp(2.4rem, 6vw, 4.2rem);
+  font-weight: 700;
+  line-height: 1.05;
+}
+
+.hero__accroche {
+  font-size: 1.15rem;
+  font-style: italic;
+  margin: 20px auto 0;
+  max-width: 480px;
+  opacity: 0.95;
+}
+
+.hero__edge {
+  position: absolute;
+  left: 0; right: 0; bottom: -1px;
+  height: 28px;
+  background:
+    linear-gradient(135deg, var(--color-principal) 50%, transparent 50%) 0 0 / 28px 28px repeat-x,
+    linear-gradient(-135deg, var(--color-principal) 50%, transparent 50%) 0 0 / 28px 28px repeat-x;
+  background-color: var(--color-fond);
+}
+
+/* ---------- SECTIONS GENERIQUES ---------- */
+
+.section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 56px 24px;
+}
+
+.section__titre {
+  font-size: 1.9rem;
+  margin-bottom: 28px;
+  position: relative;
+  display: inline-block;
+}
+
+.section__titre::after {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 3px;
+  background: var(--color-accent);
+  margin-top: 10px;
+  border-radius: 2px;
+}
+
+.section--description { padding-top: 48px; }
+
+.section__lede {
+  font-size: 1.2rem;
+  color: var(--color-encre-douce);
+  max-width: 620px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* ---------- PRODUITS ---------- */
+
+.cartes-produits {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.carte-produit {
+  background: var(--color-papier);
+  border-radius: 6px;
+  padding: 22px 20px 20px;
+  position: relative;
+  border: 1px solid rgba(43, 36, 32, 0.08);
+}
+
+.carte-produit.en-avant {
+  border: 1px solid var(--color-accent);
+}
+
+.carte-produit.en-avant::before {
+  content: "Coup de cœur";
+  position: absolute;
+  top: -11px;
+  left: 18px;
+  background: var(--color-accent);
+  color: var(--color-encre);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 3px;
+}
+
+.carte-produit__nom {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 4px 0 8px;
+}
+
+.carte-produit__desc {
+  color: var(--color-encre-douce);
+  font-size: 0.94rem;
+  margin: 0 0 16px;
+}
+
+.carte-produit__prix {
+  font-family: var(--font-mono);
+  font-size: 1.05rem;
+  color: var(--color-principal);
+}
+
+/* ---------- TICKET HORAIRES ---------- */
+
+.ticket {
+  background: var(--color-papier);
+  max-width: 380px;
+  margin: 0 auto;
+  padding: 22px 26px 26px;
+  border-radius: 4px;
+  box-shadow: 0 10px 24px rgba(43, 36, 32, 0.08);
+  clip-path: polygon(
+    0% 8px, 4% 0%, 8% 8px, 12% 0%, 16% 8px, 20% 0%, 24% 8px, 28% 0%, 32% 8px, 36% 0%,
+    40% 8px, 44% 0%, 48% 8px, 52% 0%, 56% 8px, 60% 0%, 64% 8px, 68% 0%, 72% 8px, 76% 0%,
+    80% 8px, 84% 0%, 88% 8px, 92% 0%, 96% 8px, 100% 0%,
+    100% 100%, 0% 100%
+  );
+}
+
+.ticket__entete {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-encre-douce);
+  border-bottom: 1px dashed rgba(43, 36, 32, 0.25);
+  padding-bottom: 12px;
+  margin-bottom: 12px;
+}
+
+.ticket__lignes {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+}
+
+.ticket__lignes li {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+}
+
+.ticket__lignes li span:first-child {
+  text-transform: capitalize;
+  color: var(--color-encre-douce);
+}
+
+/* ---------- AVIS ---------- */
+
+.cartes-avis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.carte-avis {
+  background: var(--color-fond);
+  border: 1px solid rgba(43, 36, 32, 0.12);
+  border-radius: 6px;
+  padding: 20px;
+}
+
+.carte-avis__note {
+  color: var(--color-accent);
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.carte-avis__commentaire {
+  font-style: italic;
+  color: var(--color-encre-douce);
+  margin: 0 0 12px;
+}
+
+.carte-avis__auteur {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ---------- FOOTER ---------- */
+
+.pied {
+  background: var(--color-encre);
+  color: var(--color-fond);
+  text-align: center;
+  padding: 48px 24px 32px;
+}
+
+.pied__tampon {
+  display: inline-block;
+  border: 2px solid var(--color-accent);
+  border-radius: 6px;
+  padding: 20px 32px;
+}
+
+.pied__nom {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  margin: 0 0 8px;
+}
+
+.pied__lien {
+  color: var(--color-accent);
+  display: inline-block;
+  margin-top: 6px;
+}
+
+.pied__mentions {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  opacity: 0.55;
+  margin-top: 28px;
+}
+
+@media (max-width: 480px) {
+  .hero__inner { padding-top: 56px; }
+}

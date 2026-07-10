@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tabac</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero__ribbon" id="ribbon-statut"></div>
+    <div class="hero__inner">
+      <p class="hero__eyebrow">Tabac-Presse</p>
+      <h1 class="hero__nom" id="nom-entreprise"></h1>
+      <p class="hero__accroche" id="accroche"></p>
+    </div>
+    <div class="hero__edge" aria-hidden="true"></div>
+  </header>
+
+  <main>
+
+    <section class="section section--description">
+      <p class="section__lede" id="description"></p>
+    </section>
+
+    <section class="section section--produits">
+      <h2 class="section__titre">Nos produits et services</h2>
+      <div class="cartes-produits" id="liste-produits"></div>
+    </section>
+
+    <section class="section section--horaires">
+      <h2 class="section__titre">Horaires</h2>
+      <div class="ticket">
+        <div class="ticket__entete">
+          <span>Tabac du Coin</span>
+          <span>Semaine</span>
+        </div>
+        <ul class="ticket__lignes" id="liste-horaires"></ul>
+        <div class="ticket__perforation" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="section section--avis">
+      <h2 class="section__titre">Avis</h2>
+      <div class="cartes-avis" id="liste-avis"></div>
+    </section>
+
+  </main>
+
+  <footer class="pied">
+    <div class="pied__tampon">
+      <p class="pied__nom" id="nom-entreprise-footer"></p>
+      <p id="adresse"></p>
+      <p><span id="telephone"></span> · <a id="email" href="#"></a></p>
+      <a id="site-web" class="pied__lien" href="#" target="_blank" rel="noopener"></a>
+    </div>
+    <p class="pied__mentions">Site propulsé par IsulaNet</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+{
+  "nomEntreprise": "Tabac Aiacciu",
+  "accroche": "Votre tabac-presse de quartier",
+  "description": "Depuis 1990, le Tabac du Coin vous accueille pour vos journaux, jeux, et produits de tabac. Dépôt de pains, cartes SIM, recharge de téléphone.",
+  "ouvert": true,
+  "couleurPrincipale": "#8B4513",
+  "couleurAccent": "#D4A373",
+  "produits": [
+    {
+      "nom": "Journaux et magazines",
+      "description": "Presse quotidienne, hebdomadaire et magazines variés.",
+      "prix": 2.5,
+      "enAvant": true
+    },
+    {
+      "nom": "Jeux de grattage",
+      "description": "Loteries, tickets à gratter, jeux de tirage.",
+      "prix": 1,
+      "enAvant": false
+    },
+    {
+      "nom": "Dépôt de pain",
+      "description": "Pain frais tous les matins (sur commande).",
+      "prix": 0,
+      "enAvant": false
+    }
+  ],
+  "horaires": {
+    "lundi": "8h00 - 19h00",
+    "mardi": "8h00 - 19h00",
+    "mercredi": "8h00 - 19h00",
+    "jeudi": "8h00 - 19h00",
+    "vendredi": "8h00 - 19h00",
+    "samedi": "9h00 - 18h00",
+    "dimanche": "Fermé"
+  },
+  "contact": {
+    "adresse": "15 rue de la Paix, 75002 Paris",
+    "telephone": "01 42 33 44 55",
+    "email": "contact@tabacducoin.fr",
+    "siteWeb": "https://instagram.com/tabacducoin"
+  },
+  "avis": [
+    {
+      "auteur": "Julie M.",
+      "note": 5,
+      "commentaire": "Super tabac, les patrons sont adorables et toujours de bon conseil."
+    },
+    {
+      "auteur": "Marc L.",
+      "note": 4,
+      "commentaire": "Bon choix de presse, un peu cher par endroit mais pratique."
+    }
+  ]
+}
